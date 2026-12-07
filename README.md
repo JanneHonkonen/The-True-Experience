@@ -1,4 +1,6 @@
 # The True Experience
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
+[![Commercial Licensing](https://img.shields.io/badge/Commercial_Licensing-Available-green.svg)](#commercial-licensing)
 
 AI that experiences a film the way a viewer does: what is seen, what is heard,
 how lines are spoken, how the music and the editing move, and how all of that
