@@ -261,17 +261,36 @@ This structured output acts as a bridge between cinematic expression and languag
 
 ## License
 
-This project is released under a **Non-Commercial License** for research, personal, and educational use.  
-**Commercial use requires a separate commercial license** from the author.
+Copyright © 2025–2026 Janne Honkonen. All rights reserved.
 
-- Free use, modification, and redistribution are allowed for non-commercial purposes.  
-- Commercial use, including integration into paid products or services, is prohibited without explicit permission.  
-- This license text must be included with any derivative works based on the concept or codebase.  
-- Commercial users must obtain a license directly from the author.
+The True Experience is available under a dual-licensing model.
 
-**Contact for commercial licensing:**  
-- X / Mastodon / Bluesky: [@JanneHonkonen](https://bsky.app/profile/jannehonkonen.com)  
-- LinkedIn or email: *first name* at owlkeep dot com
+### Open Source License
+The project is released under the GNU Affero General Public License v3.0 (AGPL-3.0-only).
+
+You are free to use, study, modify and redistribute the software, including for commercial purposes, provided that you comply with the terms of the AGPL-3.0 license.
+
+See the [LICENSE](LICENSE) file for the complete license terms.
+
+### Commercial Licensing
+Alternative commercial licenses are available for organizations and individuals who wish to use, integrate or distribute The True Experience under terms other than those provided by the AGPL-3.0 license.
+
+Commercial licensing options may include:
+
+- Proprietary software integration
+- Closed-source commercial applications
+- Commercial SaaS integration
+- OEM licensing
+- Custom development and technical support
+
+For commercial licensing inquiries, please contact the author:
+
+- Email: *first name* at owlkeep dot com
+- Linkedin: https://www.linkedin.com/in/jannehonkonen/
+- X: https://x.com/JanneHonkonen
+- Website: https://www.jannehonkonen.com
+
+Third-party components remain subject to their respective licenses.
 
 © 2025 B.Eng. Janne Honkonen. All rights reserved.
 
